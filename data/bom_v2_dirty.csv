@@ -1,0 +1,11 @@
+# 仕様: 改定BOMテストデータ (V2) - コスト・区分拡張版
+# 用途: 数量変更、新規部品追加、コスト変更、手配トグルの切り替えを含んだ改定版BOMデータ。
+Parts no,0,1,2,Quantity,Material,Description_JA,Designer,Cost,手配対象,Type
+MAIN_ASSY,x,,,1,,メインアセンブリ,Tanaka,0,,ASSY
+SUB_ASSY_A,,x,,2,,サブアセンブリA,Sato,0,,ASSY
+PART_A1,,,x, 4 ,SUS304,プレートA1,Sato,1500,◯,MANUFACTURED
+PART_A2,,,x,1,AL5052,ブラケットA2,Tanaka,2300,,MANUFACTURED
+PART_A3,,,x,2,SUS304,新規補強プレートA3,Sato,800,◯,MANUFACTURED
+PART_B,,x,,1,SUS304,シャフトB,Watanabe,3500,,MANUFACTURED
+PART_C,,x,,4,STEEL,市販ボルトC,Sato,150,◯,PURCHASED
+BASE_PLATE,x,,,1,STEEL,ベースプレート,Tanaka,8500,◯,MANUFACTURED

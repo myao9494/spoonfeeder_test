@@ -1,0 +1,10 @@
+# 仕様: 初期BOMテストデータ (V1) - コスト・区分拡張版
+# 用途: 人間が作成した想定の、不要な空白や全角文字、揺れを含む汚いCSV。
+Parts no,0,1,2,Quantity,Material,Description_JA,Designer,Cost,手配対象,Type
+MAIN_ASSY, x ,,, 1 ,,メインアセンブリ,Tanaka, 0 ,,assy
+  SUB_ASSY_A ,, x ,, ２ ,,サブアセンブリA,Sato, 0 ,,ASSY
+PART_A1,,,x,3,SUS304,プレートA1,Sato,1500, 〇 ,manufactured
+PART_A2,,, X ,1,AL5052,ブラケットA2,Tanaka,2300,,MANUFACTURED
+PART_B,,x,,1,SUS304,シャフトB,Watanabe,3200,○,MANUFACTURED
+PART_C,,x,,4,STEEL,市販ボルトC,Sato,120,○, purchased 
+BASE_PLATE,x,,,1,STEEL,ベースプレート,Tanaka,8500,,MANUFACTURED

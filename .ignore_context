@@ -1,0 +1,27 @@
+{
+  "include_comments": true,
+  "exclude_patterns": [
+    ".git",
+    "__pycache__",
+    "venv",
+    ".venv",
+    "node_modules",
+    "dist",
+    "build",
+    ".gemini",
+    ".pytest_cache",
+    ".excalidraw-cache"
+  ],
+  "selected_files": [
+    "claude.md",
+    "docs/bom_spec.md",
+    "src/__init__.py",
+    "src/bom_calculator.py",
+    "src/bom_differ.py",
+    "src/bom_validator.py",
+    "tests/__init__.py",
+    "tests/test_calculator.py",
+    "tests/test_differ.py",
+    "tests/test_validator.py"
+  ]
+}

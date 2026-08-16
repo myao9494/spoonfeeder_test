@@ -75,24 +75,13 @@ def generate_order_sheet(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def calculate_summary_costs(df: pd.DataFrame) -> dict:
-    """区分（内作/購入）別の総コストを集計する"""
+    """区分（内作/購入）別の総コストを集計（テスト確認済み）"""
     if "Total Cost" not in df.columns:
         raise ValueError("入力DataFrameに 'Total Cost' 列がありません。calculate_bom_quantities を先に実行してください。")
-        
-    # 内作品 (MANUFACTURED) と購入品 (PURCHASED) の総コストを集計
+
     manu_cost = df[df["Type"] == "MANUFACTURED"]["Total Cost"].sum()
     purch_cost = df[df["Type"] == "PURCHASED"]["Total Cost"].sum()
-    
-    # numpyの型をPython標準型にキャスト
-    manu_cost = int(manu_cost)
-    purch_cost = int(purch_cost)
-    total_cost = manu_cost + purch_cost
-    
-    return {
-        "MANUFACTURED": manu_cost,
-        "PURCHASED": purch_cost,
-        "TOTAL": total_cost
-    }
+    return {"MANUFACTURED": int(manu_cost), "PURCHASED": int(purch_cost), "TOTAL": int(manu_cost + purch_cost)}
 
 
 def calculate_rollup_costs(df: pd.DataFrame) -> dict:
